@@ -9,12 +9,9 @@
 <p><sub><a href="https://steamcommunity.com/id/moveOH/">moveOH ↗</a></sub></p>
 
 <h4>Recently Played</h4>
-<table width="700"><tr>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/1049590"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1049590/48ef324bd9d5a9445eaeb44ccca80c020f33714b/capsule_184x69.jpg?t=1794879050" width="120" alt="Eternal Return"></a><br><sub><strong>Eternal Return</strong></sub><br><sub>1,186 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2357570"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/4dd87b23d0fb4b6295f8e77178f3a080a03ebf3a/capsule_184x69.jpg?t=1793732501" width="120" alt="Overwatch®"></a><br><sub><strong>Overwatch®</strong></sub><br><sub>3.6 hrs</sub><br></td>
+<table width="280"><tr>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2357570"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/4dd87b23d0fb4b6295f8e77178f3a080a03ebf3a/capsule_184x69.jpg?t=1793732501" width="120" alt="Overwatch®"></a><br><sub><strong>Overwatch®</strong></sub><br><sub>5.4 hrs</sub><br></td>
 <td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/578080"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_184x69.jpg?t=1792718193" width="120" alt="PUBG: BATTLEGROUNDS"></a><br><sub><strong>PUBG: BATTLEGROUNDS</strong></sub><br><sub>613 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2584990"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2584990/be338a40ec9d7cc06d4b885f02b56edfb674c65f/capsule_184x69.jpg?t=1788991178" width="120" alt="Shadowverse: Worlds Beyond"></a><br><sub><strong>Shadowverse: Worlds Beyond</strong></sub><br><sub>328 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/1449850"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449850/cc22c3ceaa31b5fc073dd32d237acc65a9efde6d/capsule_184x69.jpg?t=1793252158" width="120" alt="Yu-Gi-Oh!  Master Duel"></a><br><sub><strong>Yu-Gi-Oh!  Master Duel</strong></sub><br><sub>826 hrs</sub><br></td>
 </tr></table>
 
 <h4>Most Played · Top 5</h4>
