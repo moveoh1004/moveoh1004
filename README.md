@@ -9,9 +9,8 @@
 <p><sub><a href="https://steamcommunity.com/id/moveOH/">moveOH ↗</a></sub></p>
 
 <h4>Recently Played</h4>
-<table width="280"><tr>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2357570"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/4dd87b23d0fb4b6295f8e77178f3a080a03ebf3a/capsule_184x69.jpg?t=1793732501" width="120" alt="Overwatch®"></a><br><sub><strong>Overwatch®</strong></sub><br><sub>5.4 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/578080"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_184x69.jpg?t=1792718193" width="120" alt="PUBG: BATTLEGROUNDS"></a><br><sub><strong>PUBG: BATTLEGROUNDS</strong></sub><br><sub>613 hrs</sub><br></td>
+<table width="140"><tr>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2357570"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/4dd87b23d0fb4b6295f8e77178f3a080a03ebf3a/capsule_184x69.jpg?t=1793732501" width="120" alt="Overwatch®"></a><br><sub><strong>Overwatch®</strong></sub><br><sub>9.9 hrs</sub><br></td>
 </tr></table>
 
 <h4>Most Played · Top 5</h4>
@@ -23,7 +22,7 @@
 <td align="center" valign="top" width="140"><a href="https://store.steampowered.com/app/359550/"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/capsule_184x69.jpg" width="120" alt="Tom Clancy&#x27;s Rainbow Six Siege"></a><br><sub><strong>Tom Clancy&#x27;s Rainbow Six Siege</strong></sub><br><sub>417.5 hrs</sub><br></td>
 </tr></table>
 
-<p><sub>Public Steam data · Total playtime · 2026-11-28 UTC</sub></p>
+<p><sub>Public Steam data · Total playtime · 2026-12-01 UTC</sub></p>
 
 </div>
 <!-- steam:end -->
