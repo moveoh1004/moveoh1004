@@ -10,8 +10,8 @@
 
 <h4>Recently Played</h4>
 <table width="280"><tr>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2357570"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/4dd87b23d0fb4b6295f8e77178f3a080a03ebf3a/capsule_184x69.jpg?t=1796757874" width="120" alt="Overwatch®"></a><br><sub><strong>Overwatch®</strong></sub><br><sub>9.9 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2584990"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584990/be338a40ec9d7cc06d4b885f02b56edfb674c65f/capsule_184x69.jpg?t=1796092853" width="120" alt="Shadowverse: Worlds Beyond"></a><br><sub><strong>Shadowverse: Worlds Beyond</strong></sub><br><sub>329 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2357570"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/4dd87b23d0fb4b6295f8e77178f3a080a03ebf3a/capsule_184x69.jpg?t=1796757874" width="120" alt="Overwatch®"></a><br><sub><strong>Overwatch®</strong></sub><br><sub>9.9 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2584990"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2584990/be338a40ec9d7cc06d4b885f02b56edfb674c65f/capsule_184x69.jpg?t=1796092853" width="120" alt="Shadowverse: Worlds Beyond"></a><br><sub><strong>Shadowverse: Worlds Beyond</strong></sub><br><sub>329 hrs</sub><br></td>
 </tr></table>
 
 <h4>Most Played · Top 5</h4>
@@ -23,7 +23,7 @@
 <td align="center" valign="top" width="140"><a href="https://store.steampowered.com/app/359550/"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/capsule_184x69.jpg" width="120" alt="Tom Clancy&#x27;s Rainbow Six Siege"></a><br><sub><strong>Tom Clancy&#x27;s Rainbow Six Siege</strong></sub><br><sub>417.5 hrs</sub><br></td>
 </tr></table>
 
-<p><sub>Public Steam data · Total playtime · 2026-12-08 UTC</sub></p>
+<p><sub>Public Steam data · Total playtime · 2026-12-09 UTC</sub></p>
 
 </div>
 <!-- steam:end -->
