@@ -10,10 +10,10 @@
 
 <h4>Recently Played</h4>
 <table width="560"><tr>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2584990"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2584990/be338a40ec9d7cc06d4b885f02b56edfb674c65f/capsule_184x69.jpg?t=1796092853" width="120" alt="Shadowverse: Worlds Beyond"></a><br><sub><strong>Shadowverse: Worlds Beyond</strong></sub><br><sub>344 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/3241660"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3241660/28c1bb423e9af8646047e9e881c3a0ac121647f6/capsule_184x69.jpg?t=1796910897" width="120" alt="R.E.P.O."></a><br><sub><strong>R.E.P.O.</strong></sub><br><sub>2.3 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/578080"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_184x69.jpg?t=1796284799" width="120" alt="PUBG: BATTLEGROUNDS"></a><br><sub><strong>PUBG: BATTLEGROUNDS</strong></sub><br><sub>614 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/1364780"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/capsule_184x69.jpg?t=1796962430" width="120" alt="Street Fighter™ 6"></a><br><sub><strong>Street Fighter™ 6</strong></sub><br><sub>66 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2584990"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584990/be338a40ec9d7cc06d4b885f02b56edfb674c65f/capsule_184x69.jpg?t=1796092853" width="120" alt="Shadowverse: Worlds Beyond"></a><br><sub><strong>Shadowverse: Worlds Beyond</strong></sub><br><sub>344 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/3241660"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/28c1bb423e9af8646047e9e881c3a0ac121647f6/capsule_184x69.jpg?t=1796910897" width="120" alt="R.E.P.O."></a><br><sub><strong>R.E.P.O.</strong></sub><br><sub>2.3 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/578080"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_184x69.jpg?t=1796284799" width="120" alt="PUBG: BATTLEGROUNDS"></a><br><sub><strong>PUBG: BATTLEGROUNDS</strong></sub><br><sub>614 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/1364780"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/capsule_184x69.jpg?t=1796962430" width="120" alt="Street Fighter™ 6"></a><br><sub><strong>Street Fighter™ 6</strong></sub><br><sub>66 hrs</sub><br></td>
 </tr></table>
 
 <h4>Most Played · Top 5</h4>
@@ -25,7 +25,7 @@
 <td align="center" valign="top" width="140"><a href="https://store.steampowered.com/app/359550/"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/capsule_184x69.jpg" width="120" alt="Tom Clancy&#x27;s Rainbow Six Siege"></a><br><sub><strong>Tom Clancy&#x27;s Rainbow Six Siege</strong></sub><br><sub>417.5 hrs</sub><br></td>
 </tr></table>
 
-<p><sub>Public Steam data · Total playtime · 2026-12-16 UTC</sub></p>
+<p><sub>Public Steam data · Total playtime · 2026-12-17 UTC</sub></p>
 
 </div>
 <!-- steam:end -->
