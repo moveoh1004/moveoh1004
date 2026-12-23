@@ -9,12 +9,11 @@
 <p><sub><a href="https://steamcommunity.com/id/moveOH/">moveOH ↗</a></sub></p>
 
 <h4>Recently Played</h4>
-<table width="700"><tr>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2584990"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584990/be338a40ec9d7cc06d4b885f02b56edfb674c65f/capsule_184x69.jpg?t=1796092853" width="120" alt="Shadowverse: Worlds Beyond"></a><br><sub><strong>Shadowverse: Worlds Beyond</strong></sub><br><sub>344 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/242760"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/capsule_184x69.jpg?t=1699381053" width="120" alt="The Forest"></a><br><sub><strong>The Forest</strong></sub><br><sub>2.4 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/3241660"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/28c1bb423e9af8646047e9e881c3a0ac121647f6/capsule_184x69.jpg?t=1796910897" width="120" alt="R.E.P.O."></a><br><sub><strong>R.E.P.O.</strong></sub><br><sub>2.3 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/578080"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_184x69.jpg?t=1796284799" width="120" alt="PUBG: BATTLEGROUNDS"></a><br><sub><strong>PUBG: BATTLEGROUNDS</strong></sub><br><sub>614 hrs</sub><br></td>
-<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/1364780"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/capsule_184x69.jpg?t=1796962430" width="120" alt="Street Fighter™ 6"></a><br><sub><strong>Street Fighter™ 6</strong></sub><br><sub>66 hrs</sub><br></td>
+<table width="560"><tr>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/2584990"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2584990/be338a40ec9d7cc06d4b885f02b56edfb674c65f/capsule_184x69.jpg?t=1796092853" width="120" alt="Shadowverse: Worlds Beyond"></a><br><sub><strong>Shadowverse: Worlds Beyond</strong></sub><br><sub>344 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/242760"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242760/capsule_184x69.jpg?t=1699381053" width="120" alt="The Forest"></a><br><sub><strong>The Forest</strong></sub><br><sub>2.4 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/3241660"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3241660/28c1bb423e9af8646047e9e881c3a0ac121647f6/capsule_184x69.jpg?t=1796910897" width="120" alt="R.E.P.O."></a><br><sub><strong>R.E.P.O.</strong></sub><br><sub>2.3 hrs</sub><br></td>
+<td align="center" valign="top" width="140"><a href="https://steamcommunity.com/app/578080"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_184x69.jpg?t=1796284799" width="120" alt="PUBG: BATTLEGROUNDS"></a><br><sub><strong>PUBG: BATTLEGROUNDS</strong></sub><br><sub>614 hrs</sub><br></td>
 </tr></table>
 
 <h4>Most Played · Top 5</h4>
